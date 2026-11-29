@@ -9,3 +9,12 @@ def counter_word(a: list) -> int:
     for i in range(amt):
         count += 1
     return count
+
+def counter_letter(a: list):
+    count = 0
+    temp = "".join(a)
+    new_list = list(temp)
+    amt = len(new_list)
+    for i in range(amt):
+        count += 1
+    return count

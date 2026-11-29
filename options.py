@@ -1,5 +1,5 @@
 import time
-from funcs import splitter, counter_word
+from funcs import splitter, counter_word, counter_letter
 
 def options_intro():
     print("Welcome to; File contents reader!")
@@ -25,6 +25,9 @@ def options_oneContinue():
         if txt != "" or txt != None:
             print("Choose an option!")
             print("1. Word counter")
+            print("2. Letter counter")
             ans = input("> ")
             if ans == "1":
                 print(f"There are {counter_word((splitter(txt)))} words")
+            elif ans == "2":
+                print(f"There are {counter_letter(splitter(txt))} letters")
