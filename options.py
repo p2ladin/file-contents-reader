@@ -23,11 +23,21 @@ def options_oneContinue():
         print("Input text...")
         txt = input("> ")
         if txt != "" or txt != None:
-            print("Choose an option!")
-            print("1. Word counter")
-            print("2. Letter counter")
-            ans = input("> ")
-            if ans == "1":
-                print(f"There are {counter_word((splitter(txt)))} words")
-            elif ans == "2":
-                print(f"There are {counter_letter(splitter(txt))} letters")
+            options_OptionsAgain(txt)
+        print("Continue? [Y/N]")
+        ans2 = input("> ")
+        if ans2 == "Y":
+            options_OptionsAgain(txt)
+        elif ans2 == "N":
+            print("Exiting. . .")
+            exit(0)
+
+def options_OptionsAgain(a):
+    print("Choose an option!")
+    print("1. Word counter")
+    print("2. Letter counter")
+    ans = input("> ")
+    if ans == "1":
+        print(f"There are {counter_word((splitter(a)))} words")
+    elif ans == "2":
+        print(f"There are {counter_letter(splitter(a))} letters")
