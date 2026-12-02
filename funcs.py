@@ -1,4 +1,5 @@
 
+
 def splitter(a):
     b = a.split()
     return b
@@ -18,3 +19,6 @@ def counter_letter(a: list):
     for i in range(amt):
         count += 1
     return count
+
+def counter_num(a: list):
+    pass
